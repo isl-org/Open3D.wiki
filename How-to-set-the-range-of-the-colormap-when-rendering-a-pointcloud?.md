@@ -1,4 +1,5 @@
-# Q: How to set the range of the colormap when rendering a pointcloud? I only want a color gradient from ~z=0 to z=1 although there are points above and below that region. Is this currently possible? If yes, how?
+# Q: How to set the range of the colormap when rendering a pointcloud?
+## I only want a color gradient from ~z=0 to z=1 although there are points above and below that region. Is this currently possible? If yes, how?
 
 # A:
 Please use the latest Open3D package (0.14+). Here is sample code for using the color gradient with the new API:
