@@ -10,3 +10,5 @@ Your docker container needs access to the GPU for visualization to work. This is
 
 * For Intel and AMD GPUs: http://wiki.ros.org/docker/Tutorials/Hardware%20Acceleration
 * For NVIDIA GPUs: https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/install-guide.html
+
+_For more detailed information, please see our Issues page at: https://github.com/isl-org/Open3D/issues/4174#issuecomment-1011505448_
