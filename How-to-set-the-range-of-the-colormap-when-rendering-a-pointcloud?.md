@@ -43,3 +43,7 @@ draw(
      point_size=3,
      show_skybox=False)
 ```
+
+![PCD Helix](https://user-images.githubusercontent.com/41028320/144910944-c2071635-5579-4891-b646-e1b9ef885498.png)
+
+_For more detailed information, please see our Issues page at: https://github.com/isl-org/Open3D/issues/2545#issuecomment-987119956_
