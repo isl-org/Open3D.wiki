@@ -1,1 +1,1 @@
-Welcome to the Open3D FAQ section!
+# Welcome to the Open3D FAQ section!
