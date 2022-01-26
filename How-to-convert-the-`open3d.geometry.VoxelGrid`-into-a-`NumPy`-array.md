@@ -1,5 +1,5 @@
-## Q: How to convert the `open3d.geometry.VoxelGrid` into a `NumPy` array?
-## A:
+# Q: How to convert the `open3d.geometry.VoxelGrid` into a `NumPy` array?
+# A:
 You can get the voxel indices and colors as `Numpy` arrays like this:
 
 ```
