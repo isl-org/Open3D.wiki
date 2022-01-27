@@ -4,7 +4,7 @@
 # A:
 Please use the latest Open3D package (0.14+). Here is sample code for using the color gradient with the new API:
 
-```
+```python
 import open3d as o3d
 from open3d.core import Tensor, concatenate
 from open3d.visualization import rendering, draw
