@@ -2,7 +2,7 @@
 
 ## Problem: Python code not working properly in another process.
 
-To reproduce, use these code:
+To reproduce the problem, please use this code:
 ```
 import open3d as o3d
 import numpy as np
