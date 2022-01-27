@@ -2,7 +2,7 @@
 # A:
 You can get the voxel indices and colors as `Numpy` arrays like this:
 
-```
+```python
 voxels = voxel_grid.get_voxels()  # returns list of voxels
 indices = np.stack(list(vx.grid_index for vx in voxels))
 colors = np.stack(list(vx.color for vx in voxels))
