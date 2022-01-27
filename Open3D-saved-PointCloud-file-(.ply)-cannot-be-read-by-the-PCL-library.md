@@ -7,7 +7,7 @@ o3d.io.write_point_cloud(...)
 pcl::io::readPLYFile(...)
 ```
 
-Then pcl will get empty cloud.
+Then `pcl` would get empty cloud.
 
 This occurs in the following environment:
 
