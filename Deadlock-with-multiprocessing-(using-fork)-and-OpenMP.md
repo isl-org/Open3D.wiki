@@ -3,7 +3,8 @@
 ## Problem: Python code not working properly in another process.
 
 To reproduce the problem, please use this code:
-```
+
+```python
 import open3d as o3d
 import numpy as np
 from multiprocessing import Process, set_start_method
