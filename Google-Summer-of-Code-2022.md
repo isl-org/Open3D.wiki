@@ -28,26 +28,26 @@ Contributors and their project proposals will be selected based on the meeting w
 
 ### Development
 
-If you are selected for a particular project, then you will be fully integrated into the core Open3D development team. 
+If you are selected for a particular project, then you will be fully integrated into the core Open3D development team.
 Use the community bonding period (May 20 - June 12) to get used to working with Open3D and interacting with the core development team. Check in with your mentor and start by fixing some of the open issues to get used to the development process. The "work" period begins on June 13th and ends in September. You will attend regular status meetings, which are a great opportunity to ask questions and get feedback on your progress. You will also be able to follow along as everyone works collaboratively on the next Open3D release.
 
 Make sure to keep your mentor in the loop with your progress, and reach out to them on discord or in a meeting if you have any questions. Structure your project in smaller pull requests that are reviewed and merged into Open3D gradually. You can find more software development advice in the [GSoC contributor guide](https://developers.google.com/open-source/gsoc/help/contributor-guidance).
 
 # Ideas List
 
-### 1. Geometry processing algorithms for tensor-based geometry.
+### 1. Geometry processing algorithms for tensor-based geometry
 
 <p align="center">
 <img width="30%"
  src="http://www.open3d.org/docs/latest/_images/tutorial_geometry_surface_reconstruction_11_1.png">
 </p>
 
-* **Description:** The goal of this project is to enhance the functionality of Open3D tensor-based 3D geometry processing algorithms. You’ll be contributing to the core geometry processing features of Open3D. Currently, Open3D supports comprehensive geometry processing with legacy Eigen based geometry types, while tensor-based geometry support is limited.
+* **Description:** The goal of this project is to enhance the functionality of Open3D tensor-based 3D geometry processing algorithms. You’ll be contributing to the core geometry processing features of Open3D. Currently, Open3D supports comprehensive geometry processing with legacy Eigen-based geometry types, while tensor-based geometry support is limited.
 * **Expected outcomes:**
-    - Surface reconstruction for triangle mesh. (C++ and Python wrappers)
-    - Geometry sampling for triangle mesh and point clouds (uniform sampling, decimation methods, clustering, etc.)  (C++ and Python wrappers).
+    - Surface reconstruction for triangle mesh (C++ and Python wrappers).
+    - Geometry sampling for triangle mesh and point clouds (uniform sampling, decimation methods, clustering, etc.) (C++ and Python wrappers).
 * **Skills required:** C++, Python, 3D Geometry
-* **Expected size:** 350hr 
+* **Expected size:** 350hr
 * **Difficulty level:** Medium
 * **References:**
     - [Surface reconstruction](http://www.open3d.org/docs/latest/tutorial/geometry/surface_reconstruction.html)
@@ -56,7 +56,7 @@ Make sure to keep your mentor in the loop with your progress, and reach out to t
 ### 2. I/O and geometry creation APIs for tensor-based geometry
 
 <p align="center">
-<img width="30%" 
+<img width="30%"
  src="https://3d-api.si.edu/content/document/3d_package:d8c636ce-4ebc-11ea-b77f-2e728ce88125/scene-image-thumb.jpg">
 </p>
 
@@ -65,23 +65,23 @@ Make sure to keep your mentor in the loop with your progress, and reach out to t
     - I/O of geometry classes for tensor-based geometry (C++ and Python wrappers).
     - Geometry creation API for tensor-based geometry (C++ and Python wrappers).
 * **Skills required:** C++, Python
-* **Expected size:** 350hr 
+* **Expected size:** 350hr
 * **Difficulty level:** Medium
 * **References:**
     - [Legacy file I/O support](http://www.open3d.org/docs/latest/tutorial/geometry/file_io.html)
     - [Legacy geometry creation support](http://www.open3d.org/docs/latest/python_api/open3d.geometry.TriangleMesh.html) (`create_*` functions).
 
-### 3. Open3D visualization on cloud notebooks.
+### 3. Open3D visualization on cloud notebooks
 
 <p align="center">
 <img width=60% src="http://www.open3d.org/docs/latest/_images/webrtc_visualizer.gif">
 </p>
 
-* **Description:** Currently, Open3D visualization does not work consistently on cloud notebooks such as Google collab. This is due to a need to modernize the Open3D Jupyter widget as well as use CPU rendering when a GPU with graphics capability is not available in the cloud notebook. This will enable new users to quickly start working with Open3D visualization by directly opening tutorial notebooks in the cloud.
-* **Expected outcomes:** Open3D visualization examples can be run from Google collab.
+* **Description:** Currently, Open3D visualization does not work consistently on cloud notebooks such as Google Colab. This is due to a need to modernize the Open3D Jupyter widget as well as use CPU rendering when a GPU with graphics capability is not available in the cloud notebook. This will enable new users to quickly start working with Open3D visualization by directly opening tutorial notebooks in the cloud.
+* **Expected outcomes:** Open3D visualization examples can be run from Google Colab.
 * **Skills required:** Python, C++, JavaScript.
 * **Expected size:** 175hr
-* **Difficulty level:** Hard
+* **Difficulty level:** Medium
 * **References:**
     - [Web visualizer and Jupyter support](http://www.open3d.org/docs/latest/tutorial/visualization/web_visualizer.html)
 
@@ -93,10 +93,10 @@ Make sure to keep your mentor in the loop with your progress, and reach out to t
 <img height=240px src="http://www.open3d.org/docs/latest/_images/color1.png">
 </p>
 
-* **Description:** Open3D is rapidly adding new 3D rendering features while supporting cross-platform 3D rendering on GPU, CPU and remotely via WebRTC. Rapid code updates sometimes lead to unintended changes to rendering with different modes. We want to be able to detect such unintended changes before they are incorporated into Open3D through visualization regression CI tests. A library of reference rendering images can be created for pre-defined workflows and these compared with new rendering results to detect unintended rendering output. 
+* **Description:** Open3D is rapidly adding new 3D rendering features while supporting cross-platform 3D rendering on GPU, CPU and remotely via WebRTC. Rapid code updates sometimes lead to unintended changes to rendering with different modes. We want to be able to detect such unintended changes before they are incorporated into Open3D through visualization regression CI tests. A library of reference rendering images can be created for pre-defined workflows and these compared with new rendering results to detect unintended rendering output.
 * **Expected outcomes:** Open3D visualization examples should be verified to work correctly on GitHub actions (CPU rendering) and on Google cloud (Nvidia GPU rendering). Additional unit tests should be added for primary rendering functionality. An optional component, if time permits, is to test that various GUI interactions (such as mouse clicks) produce the correct visible result.
-* **Skills required:** Python, C++, Image matching, test automation.
-* **Expected size:** 350hr 
+* **Skills required:** Python, C++, image matching, test automation.
+* **Expected size:** 350hr
 * **Difficulty level:** Medium
 * **References:**
      1. [Graphics Tests — Iris 3.2.dev0 documentation](https://scitools-iris.readthedocs.io/en/stable/developers_guide/contributing_graphics_tests.html)
@@ -109,7 +109,7 @@ Make sure to keep your mentor in the loop with your progress, and reach out to t
  src="https://1.bp.blogspot.com/-NqIZW6g8LXI/YEgP4wlUZBI/AAAAAAAAE_U/yDeXAlNzP4sYG4Gf1kWvONi8V8N2qikTQCNcBGAsYHQ/s16000/busy_intersection.gif">
 </p>
 
-* **Description:** Open3D-ML is an extension of Open3D for 3D machine learning tasks. This repo focuses on applications such as 3D semantic segmentation and 3D object detection and provides pretrained models that reproduce state-of-the-art performance. The goal is to implement a new state-of-the-art 3D Object detection model (PV-RCNN++) in PyTorch and TensorFlow and train it on large scale datasets like Waymo to reproduce the original author's results. You will be provided with access to compute resources for this project.
+* **Description:** Open3D-ML is an extension of Open3D for 3D machine learning tasks. This repo focuses on applications such as 3D semantic segmentation and 3D object detection and provides pre-trained models that reproduce state-of-the-art performance. The goal is to implement a new state-of-the-art 3D Object detection model (PV-RCNN++) in PyTorch and TensorFlow and train it on large scale datasets like Waymo to reproduce the original author's results. You will be provided with access to compute resources for this project.
 * **Expected Outcomes:**
     - Implement PV-RCNN++ training and evaluation with PyTorch.
     - Train and reproduce results on Waymo dataset.
