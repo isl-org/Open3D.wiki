@@ -51,7 +51,9 @@ Make sure to keep your mentor in the loop with your progress, and reach out to t
 * **Difficulty level:** Medium
 * **References:**
     - [Surface reconstruction](http://www.open3d.org/docs/latest/tutorial/geometry/surface_reconstruction.html)
-    - [Geometry processing](http://www.open3d.org/docs/latest/tutorial/geometry/index.html)
+    - [Point cloud processing](http://www.open3d.org/docs/latest/tutorial/geometry/pointcloud.html)
+    - [Mesh processing](http://www.open3d.org/docs/latest/tutorial/geometry/mesh.html)
+    - [Open3D Geometry classess](http://www.open3d.org/docs/latest/tutorial/geometry/index.html)
 
 ### 2. I/O and geometry creation APIs for tensor-based geometry
 
