@@ -139,7 +139,9 @@ Make sure to keep your mentor in the loop with your progress, and reach out to t
 - Benjamin Ummenhofer (@benjaminum)
 - Sanskar Agrawal (@sanskar107)
 
-### [Open3D GSoC Discussions](https://github.com/isl-org/Open3D/discussions/categories/gsoc)
+### Forum
+- [Join Our Discord server](https://discord.gg/D35BGvn). Post your question in the `gsoc-gsod-2022` channel.
+- [Open3D GSoC Discussions](https://github.com/isl-org/Open3D/discussions/categories/gsoc)
 
 ***
 Adapted from [FFMPEG GSoC ideas page](https://trac.ffmpeg.org/wiki/SponsoringPrograms/GSoC/2022)
