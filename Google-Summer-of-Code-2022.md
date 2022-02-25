@@ -46,6 +46,7 @@ Make sure to keep your mentor in the loop with your progress, and reach out to t
 * **Expected outcomes:**
     - Surface reconstruction for triangle mesh (C++ and Python wrappers).
     - Geometry sampling for triangle mesh and point clouds (uniform sampling, decimation methods, clustering, etc.) (C++ and Python wrappers).
+* **Possible Mentors:** Yixing Lao, Sameer Sheorey, Rishabh Singh
 * **Skills required:** C++, Python, 3D Geometry
 * **Expected size:** 350hr
 * **Difficulty level:** Medium
@@ -66,6 +67,7 @@ Make sure to keep your mentor in the loop with your progress, and reach out to t
 * **Expected outcomes:**
     - I/O of geometry classes for tensor-based geometry (C++ and Python wrappers).
     - Geometry creation API for tensor-based geometry (C++ and Python wrappers).
+* **Possible Mentors:** Rishabh Singh, Rene Sepulveda, Yixing Lao
 * **Skills required:** C++, Python
 * **Expected size:** 350hr
 * **Difficulty level:** Medium
@@ -81,6 +83,7 @@ Make sure to keep your mentor in the loop with your progress, and reach out to t
 
 * **Description:** Currently, Open3D visualization does not work consistently on cloud notebooks such as Google Colab. This is due to a need to modernize the Open3D Jupyter widget as well as use CPU rendering when a GPU with graphics capability is not available in the cloud notebook. This will enable new users to quickly start working with Open3D visualization by directly opening tutorial notebooks in the cloud.
 * **Expected outcomes:** Open3D visualization examples can be run from Google Colab.
+* **Possible Mentors:** Yixing Lao, Rene Sepulveda
 * **Skills required:** Python, C++, JavaScript.
 * **Expected size:** 175hr
 * **Difficulty level:** Medium
@@ -97,6 +100,7 @@ Make sure to keep your mentor in the loop with your progress, and reach out to t
 
 * **Description:** Open3D is rapidly adding new 3D rendering features while supporting cross-platform 3D rendering on GPU, CPU and remotely via WebRTC. Rapid code updates sometimes lead to unintended changes to rendering with different modes. We want to be able to detect such unintended changes before they are incorporated into Open3D through visualization regression CI tests. A library of reference rendering images can be created for pre-defined workflows and these compared with new rendering results to detect unintended rendering output.
 * **Expected outcomes:** Open3D visualization examples should be verified to work correctly on GitHub actions (CPU rendering) and on Google cloud (Nvidia GPU rendering). Additional unit tests should be added for primary rendering functionality. An optional component, if time permits, is to test that various GUI interactions (such as mouse clicks) produce the correct visible result.
+* **Possible Mentors:** Sameer Sheorey, Rene Sepulveda
 * **Skills required:** Python, C++, image matching, test automation.
 * **Expected size:** 350hr
 * **Difficulty level:** Medium
@@ -116,6 +120,7 @@ Make sure to keep your mentor in the loop with your progress, and reach out to t
     - Implement PV-RCNN++ training and evaluation with PyTorch.
     - Train and reproduce results on Waymo dataset.
     - Port the PyTorch implementation to TensorFlow and ensure results can be reproduced.
+* **Possible Mentors:** Sanskar Agarwal, Benjamin Ummenhoffer
 * **Skills Required:** Python, PyTorch, TensorFlow.
 * **Expected size:** 350 hrs.
 * **Difficulty level:** Medium
@@ -138,6 +143,7 @@ Make sure to keep your mentor in the loop with your progress, and reach out to t
 - Rene Sepulveda (@errissa)
 - Benjamin Ummenhofer (@benjaminum)
 - Sanskar Agrawal (@sanskar107)
+- Rishabh Singh (@reyanshsolis)
 
 ### Forum
 - [Join Our Discord server](https://discord.gg/D35BGvn). Post your question in the `gsoc-gsod-2022` channel.
