@@ -1,5 +1,6 @@
 [TEMP]
-- Ref: https://developers.google.com/season-of-docs/docs/org-proposal-template
+- https://developers.google.com/season-of-docs/docs/org-proposal-template
+- http://www.open3d.org/2019/04/11/season-of-docs-for-open3d/
 
 
 # Update Open3D C++/Python API docs and examples - Open3D
