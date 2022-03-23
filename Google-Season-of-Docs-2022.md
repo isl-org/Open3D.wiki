@@ -2,13 +2,13 @@
 
 Proposal for Google Season of Docs 2022.
 
-## About the Open3D organization
+## About Open3D.org
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/1501945/159715138-0ce930ed-514c-4301-97dd-f7a2ac96b1bf.png" width="240" />
 </p>
 
-[Open3D.org](http://open3d.org/) lives under the umbrella of the non-profit [Embodied AI Foundation](https://www.embodiedaifoundation.org/). The Embodied AI Foundation provides support with the administration and coordination of the resources needed for the development of Open3D. The Open3D project was originally created within the Intel Labs at Intel, and the development of Open3D is done in collaboration with Intel Labs.
+[Open3D.org](http://open3d.org/) lives under the non-profit [Embodied AI Foundation](https://www.embodiedaifoundation.org/). The Embodied AI Foundation provides support with the administration and coordination of the resources needed for the development of Open3D. Open3D was originally created within Intel Labs, and the development of Open3D is done in collaboration with Intel Labs.
 
 ## About Open3D
 
@@ -21,3 +21,24 @@ Open3D is an open-source library that supports rapid software developments that 
 The Open3D frontend exposes a set of carefully selected data structures and algorithms in both C++ and Python. The backend is highly optimized and is set up for parallelization. Open3D was developed from a clean slate with a small and carefully considered set of dependencies. It can be set up on different platforms and compiled from source with minimal effort. The code is clean, consistently styled, and maintained via a clear code review mechanism. 
 
 With a total of 2.5M+ Python downloads in 2021, Open3D is widely used by engineers and researchers worldwide working on 3D computer vision, computer graphics, 3D visualization, and more. We welcome contributions from the open-source community.
+
+## Open3D's Google Season of Docs 2022 project
+
+### Problem
+
+
+### Scope
+
+### Measuring project's success
+
+### Timeline
+
+## Budget
+
+## Additional information
+
+- Previous experience with technical writers or documentation
+  - Open3D has participated in Google Season of Docs 2019.
+- Previous experience in Season of Docs, Google Summer of Code
+  - Open3D has participated in Google Season of Docs 2019.
+  - Open3D was been selected to participate in Google Summer of Code 2022.
