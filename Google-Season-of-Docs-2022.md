@@ -1,3 +1,7 @@
+[TEMP]
+- Ref: https://developers.google.com/season-of-docs/docs/org-proposal-template
+
+
 # Update Open3D C++/Python API docs and examples - Open3D
 
 Proposal for Google Season of Docs 2022.
