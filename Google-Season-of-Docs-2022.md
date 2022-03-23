@@ -2,7 +2,7 @@
 
 Proposal for Google Season of Docs 2022.
 
-## About Open3D.org
+## About the Open3D organization
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/1501945/159715138-0ce930ed-514c-4301-97dd-f7a2ac96b1bf.png" width="240" />
