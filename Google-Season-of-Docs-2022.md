@@ -23,16 +23,37 @@ Proposal for Google Season of Docs 2022.
 
 Open3D is an open-source library that supports rapid software developments that deal with 3D data. Core features of Open3D include: 3D data structures, 3D data processing algorithms, scene reconstruction, surface alignment, 3D visualization, physically based rendering (PBR), 3D machine learning support with PyTorch and TensorFlow, GPU acceleration for core 3D operations, and more.
 
-The Open3D frontend exposes a set of carefully selected data structures and algorithms in both C++ and Python. The backend is highly optimized and is set up for parallelization. Open3D was developed from a clean slate with a small and carefully considered set of dependencies. It can be set up on different platforms and compiled from source with minimal effort. The code is clean, consistently styled, and maintained via a clear code review mechanism. 
+The Open3D frontend exposes a set of carefully selected data structures and algorithms in both C++ and Python. The backend is highly optimized and is set up for parallelization. Open3D was developed from a clean slate with a small and carefully considered set of dependencies. It can be set up on different platforms and compiled from source with minimal effort. The code is clean, consistently styled, and maintained via a clear code review mechanism.
 
-With a total of 2.5M+ Python downloads in 2021, Open3D is vastly popular among engineers and researchers worldwide working on 3D computer vision, computer graphics, 3D visualization, and more. We welcome contributions from the open-source community. By contributing to Open3D's Google Season of Docs 2022 projects, you will make an impact on one of the most vibrant 3D computer vision communities. 
+With a total of 2.5M+ Python downloads in 2021, Open3D is vastly popular among engineers and researchers worldwide working on 3D computer vision, computer graphics, 3D visualization, and more. We welcome contributions from the open-source community. By contributing to Open3D's Google Season of Docs 2022 projects, you will make an impact on one of the most vibrant 3D computer vision communities.
 
 ## Open3D's Google Season of Docs 2022 project
 
 ### Problem
 
+Open3D's functionalities are growing rapidly, recently we have added the tensor-based geometry classes and algorithms, CUDA acceleration, new visualizer capabilities and more. However, some of the documentations are missing or are not up-to-date. Based on the GitHub issues that we received, users find it confusing to switch between the new and old APIs, and users want more "how to do X" examples to be added to demonstrate the usage of the Open3D library.
 
 ### Scope
+
+The Open3D's Google Season of Docs 2022 project has the following scope.
+
+#### Topic 1: Update Python/C++ API documentation.
+
+Open3D is a multi-language library that has support for both C++ and Python. The documentation are hosted on [Open3D documentation website](http://www.open3d.org/docs/latest/). We want to:
+
+- Add new documentations for undocumented Python/C++ APIs.
+- Update outdated documentations to make them consistent with current functionalities.
+- Ensure consistency between the Python and C++ documentations.
+- Add code snippets in API documentations for clearer illustrations.
+
+#### Topic 2: Update/add examples on "how to do X in Open3D"
+
+We would like to provide a section in the documentation explaining how to perform basic functionalities using the Open3D library. Most of this information already exists within the current documentation, but it needs to be refactored and adapted to follow a common format. Examples of these functionalities would be:
+
+- How to load and visualize a point cloud with customized camera pose using Open3D?
+- How to render a triangle mesh to image without a windowing system?
+- How to add a custom ML operation in Open3D-ML?
+- ...
 
 ### Measuring project's success
 
