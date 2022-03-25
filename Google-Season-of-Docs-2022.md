@@ -111,9 +111,26 @@ We would like to provide a section in the documentation explaining how to perfor
 
 ## Additional information
 
-- Previous experience with technical writers or documentation
-  - Open3D has participated in Google Season of Docs 2019.
-- Previous experience in Season of Docs, Google Summer of Code
-  - Open3D has participated in Google Season of Docs 2019.
-  - Open3D was been selected to participate in Google Summer of Code 2022.
+- **Open3D has successfully completed Google Season of Docs 2019**. We worked
+  closely with our technical writer Rohan in this project.
+  - Project page:
+    [Link to Open3D GSOC 2019 project page](https://developers.google.com/season-of-docs/docs/2019/participants/project-open3d-1).
+  - Final report: Please checkout this
+    [final report](https://medium.com/@rohanrathi_17702/google-season-of-docs-at-open3d-314a361234f5).
+    In the report, you will find detailed information on specific components
+    (e.g. color map, camera, bounding box, geometry base, and etc.) the technical
+    writer has contributed to.
+  - Mentorship: We have two mentors from the Open3D organization for this
+    project.
+  - Meetings: The technical writer joined our weekly whole-team meeting, as well
+    as regular documentation meeting with the mentors.
+  - Review process: The documentation contribution made by the technical
+    followed our usual code review process, where each pull request must pass
+    all CI unit tests and receive at least one approval from teh admin team.
+- **Open3D has been selected for Google Summer of Code 2022**.
+  We are grateful and and excited to be selected as a participating organization
+  for the Google Summer of Code 2022. We will be working with participating
+  developers from all over the world to develop various components of Open3D.
+  - Official announcement: [Link](https://summerofcode.withgoogle.com/programs/2022/organizations/open3d-team).
+  - Open3D GSoC 2022 proposals: [Link](https://github.com/isl-org/Open3D_website/wiki/Google-Summer-of-Code-2022).
 
