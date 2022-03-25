@@ -115,24 +115,15 @@ We would like to provide a section in the documentation explaining how to perfor
 
 Open3D participated in Google Season of Docs 2019 with a successful completion.
 
-- Official project page: [Link](https://developers.google.com/season-of-docs/docs/2019/participants/project-open3d-1).
+- Project proposal: [Link](https://developers.google.com/season-of-docs/docs/2019/participants/project-open3d-1).
 - Final report: [Link](https://medium.com/@rohanrathi_17702/google-season-of-docs-at-open3d-314a361234f5).
-  - In this report, you will find detailed information on specific components
-    (e.g. color map, camera, bounding box, geometry base, and etc.) the
-    technical writer has contributed to.
-- Organization & collaboration: The technical writer joined our weekly
-  whole-team meeting, as well as regular documentation meeting with the mentors.
-  We have two mentors from the Open3D organization for this project.
-- Review process: The documentation contribution made by the technical
-  followed our usual code review process, where each pull request must pass
-  all CI unit tests and receive at least one approval from teh admin team.
+  - In this report, you will find detailed information on specific components (e.g. color map, camera, bounding box, geometry base, and etc.) the technical writer has contributed to.
+- Organization & collaboration: The technical writer joined our weekly whole-team meeting, as well as regular documentation meeting with the mentors. We have two mentors from the Open3D organization for this project.
+- Review process: The documentation contribution made by the technical followed our usual code review process, where each pull request must pass all CI unit tests and receive at least one approval from teh admin team.
 
 ### Open3D has been selected for Google Summer of Code 2022
 
-We are excited to be selected as a participating organization for the Google
-Summer of Code 2022. We will be working with participating developers from all
-over the world to develop various components of Open3D. See the following links
-for more information.
+We are excited to be selected as a participating organization for the Google Summer of Code 2022. We will be working with participating developers from all over the world to develop various components of Open3D. See the following links for more information.
 
 - Official announcement: [Link](https://summerofcode.withgoogle.com/programs/2022/organizations/open3d-team).
 - Open3D GSoC 2022 proposals: [Link](https://github.com/isl-org/Open3D_website/wiki/Google-Summer-of-Code-2022).
