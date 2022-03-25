@@ -116,7 +116,7 @@ We would like to provide a section in the documentation explaining how to perfor
 Open3D participated in Google Season of Docs 2019 with a successful completion.
 
 - Official project page: [Link](https://developers.google.com/season-of-docs/docs/2019/participants/project-open3d-1).
-- Final report: [](https://medium.com/@rohanrathi_17702/google-season-of-docs-at-open3d-314a361234f5).
+- Final report: [Link](https://medium.com/@rohanrathi_17702/google-season-of-docs-at-open3d-314a361234f5).
   - In this report, you will find detailed information on specific components
     (e.g. color map, camera, bounding box, geometry base, and etc.) the
     technical writer has contributed to.
