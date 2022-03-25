@@ -88,7 +88,7 @@ We measure the project's success based on whether we have reached our goal for e
 
 ### Timeline
 
-|         |                                                                                |
+| Date    | Item                                                                           |
 | ------- | ------------------------------------------------------------------------------ |
 | May     | Orientation. Knowledge transfer on code organization and contribution process. |
 | Jun-Jul | Complete topic 1, 2, and 3 within the `open3d::core` scope.                    |
@@ -98,10 +98,12 @@ We measure the project's success based on whether we have reached our goal for e
 
 ## Budget
 
-100% of the budget goes to our technical writers.
-
-- Total amounts 12,000 for (2) technical writers
-- 100 thank you gifts for the writers
+| Item                                  | Amount     |
+| ------------------------------------- | ---------- |
+| Stipend for technical writer A        | 6,000 USD  |
+| Stipend for technical writer B        | 6,000 USD  |
+| Thank-you gifts for technical writers | 100 USD    |
+| Total                                 | 12,100 USD |
 
 ## Additional information
 
