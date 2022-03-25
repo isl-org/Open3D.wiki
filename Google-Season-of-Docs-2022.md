@@ -114,3 +114,7 @@ We are excited to be selected as a participating organization for the Google Sum
 
 - Official announcement: [Link](https://summerofcode.withgoogle.com/programs/2022/organizations/open3d-team).
 - Open3D GSoC 2022 proposals: [Link](https://github.com/isl-org/Open3D_website/wiki/Google-Summer-of-Code-2022).
+
+<!-- https://developers.google.com/season-of-docs/docs/org-proposal-template -->
+<!-- http://www.open3d.org/2019/04/11/season-of-docs-for-open3d/ -->
+<!-- https://developers.google.com/season-of-docs/docs/2019/participants -->
