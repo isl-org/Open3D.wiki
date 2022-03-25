@@ -88,15 +88,20 @@ We measure the project's success based on whether we have reached our goal for e
 
 ### Timeline
 
+The timeline is organized based on the abstraction layers in Open3D.
+Documentation topics 1, 2, and 3 will be implemented within each scope.
+
 | Date    | Item                                                                           |
 | ------- | ------------------------------------------------------------------------------ |
 | May     | Orientation. Knowledge transfer on code organization and contribution process. |
-| Jun-Jul | Complete topic 1, 2, and 3 within the `open3d::core` scope.                    |
-| Aug-Sep | Complete topic 1, 2, and 3 within the `open3d::geometry` scope.                |
-| Oct     | Complete topic 1, 2, and 3 within the `open3d::pipelines` scope.               |
+| Jun-Jul | Complete documentation topic 1, 2, and 3 within the `open3d::core` scope.      |
+| Aug-Sep | Complete documentation topic 1, 2, and 3 within the `open3d::geometry` scope.  |
+| Oct     | Complete documentation topic 1, 2, and 3 within the `open3d::pipelines` scope. |
 | Nov     | Project completion and final review.                                           |
 
-## Budget
+## Project budget
+
+All project budgets go to our technical writers.
 
 | Item                                  | Amount     |
 | ------------------------------------- | ---------- |
