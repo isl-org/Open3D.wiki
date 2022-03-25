@@ -35,12 +35,19 @@ Check out our recent release videos:
   <a href="https://www.youtube.com/watch?v=ku43d7VPbR4">
     <img src="https://img.youtube.com/vi/ku43d7VPbR4/0.jpg" alt="Open3D 0.14 release" width="240">
   </a>
-  Open3D 0.14 release
+</p>
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=ku43d7VPbR4">Open3D 0.14 release video/a>
 </p>
 
-[![Open3D 0.14 release](https://img.youtube.com/vi/ku43d7VPbR4/0.jpg)](https://www.youtube.com/watch?v=ku43d7VPbR4)
-[![Open3D 0.15 release](https://img.youtube.com/vi/Bs9ry0q3wT0/0.jpg)](https://www.youtube.com/watch?v=Bs9ry0q3wT0)
-
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=Bs9ry0q3wT0">
+    <img src="https://img.youtube.com/vi/Bs9ry0q3wT0/0.jpg" alt="Open3D 0.15 release" width="240">
+  </a>
+</p>
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=Bs9ry0q3wT0">Open3D 0.15 release video/a>
+</p>
 
 ## Open3D's Google Season of Docs 2022 project
 
