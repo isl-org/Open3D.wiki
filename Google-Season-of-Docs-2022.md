@@ -29,6 +29,12 @@ The Open3D frontend exposes a set of carefully selected data structures and algo
 
 With a total of 2.5M+ Python downloads in 2021, Open3D is vastly popular among engineers and researchers worldwide working on 3D computer vision, computer graphics, 3D visualization, and more. We welcome contributions from the open-source community. By contributing to Open3D's Google Season of Docs 2022 projects, you will make an impact on one of the most vibrant 3D computer vision communities.
 
+Check out our recent release videos:
+
+[![Open3D 0.14 release](https://img.youtube.com/vi/ku43d7VPbR4/0.jpg)](https://www.youtube.com/watch?v=ku43d7VPbR4)
+[![Open3D 0.15 release](https://img.youtube.com/vi/Bs9ry0q3wT0/0.jpg)](https://www.youtube.com/watch?v=Bs9ry0q3wT0)
+
+
 ## Open3D's Google Season of Docs 2022 project
 
 ### Problem
