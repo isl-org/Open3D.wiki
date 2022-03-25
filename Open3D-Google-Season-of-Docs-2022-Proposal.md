@@ -5,11 +5,12 @@
 - Videos, Images
 - Add course work requirement
 
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/1501945/160080342-85ca8b5a-be9e-4287-88cb-9645549efe77.png" width="480" />
-</p>
 
-# Update Open3D C++/Python API docs and examples
+# GSoD 2022: Update Open3D C++/Python API Docs and Examples
+
+<!-- <p align="center">
+  <img src="https://user-images.githubusercontent.com/1501945/160080342-85ca8b5a-be9e-4287-88cb-9645549efe77.png" width="480" />
+</p> -->
 
 ## About Open3D
 
@@ -25,30 +26,45 @@ With a total of 2.5M+ Python downloads in 2021, Open3D is vastly popular among e
 
 Open3D.org lives under the non-profit [Embodied AI Foundation](https://www.embodiedaifoundation.org/). The Embodied AI Foundation provides support with the administration and coordination of the resources needed for the development of Open3D. Open3D was originally created within Intel Labs, and the development of Open3D is done in collaboration with Intel Labs.
 
-Check out our recent release videos: [Open3D 0.14 release](https://www.youtube.com/watch?v=ku43d7VPbR4), [Open3D 0.15 release](https://www.youtube.com/watch?v=Bs9ry0q3wT0), 
+Information summary:
+- GSoD 2022 project name: Update Open3D C++/Python API docs and examples
+- Organization: Open3D team [http://www.open3d.org](http://www.open3d.org)
+- Source code: [https://github.com/isl-org/Open3D](https://github.com/isl-org/Open3D)
+- Documentation: [http://www.open3d.org/docs/latest](http://www.open3d.org/docs/latest/)
+- Youtube: [https://www.youtube.com/channel/UCRJBlASPfPBtPXJSPffJV-w](https://www.youtube.com/channel/UCRJBlASPfPBtPXJSPffJV-w)
+- Check out our recent release videos: [Open3D 0.14](https://www.youtube.com/watch?v=ku43d7VPbR4), [Open3D 0.15](https://www.youtube.com/watch?v=Bs9ry0q3wT0)
 
 ## Open3D's Google Season of Docs 2022 project
 
 ### Problem
 
-Open3D's functionalities are growing rapidly, recently we have added the tensor-based geometry classes and algorithms, CUDA acceleration, new visualizer capabilities and more. However, some of the documentations are missing (especially C++) or are not up-to-date. Based on the GitHub issues that we received, users find it confusing to switch between the new and old APIs, and users want more "how to do X" examples to be added to demonstrate the usage of the Open3D library.
+Open3D's functionalities are growing rapidly, recently we have added the tensor-based geometry classes and algorithms, CUDA acceleration, new visualizer capabilities and more. However, some of the documentations are missing (especially C++) or are not up-to-date. Based on the GitHub issues that we received, users find it confusing to switch between the new and old APIs, and users of asked about "how to do X with Open3D" questions.
 
-### Scope
+### Project scope
 
-The Open3D's Google Season of Docs 2022 project has the following scope.
+#### Topic 1: Add or update Python/C++ API documentation
 
-#### Topic 1: Update Python/C++ API documentation
+Open3D is a multi-language library that has support for both C++ and Python. The goal is for the documentation to cover all public APIs and be up-to-date. API documentation includes the documentation on classes and functions.
 
-Open3D is a multi-language library that has support for both C++ and Python. The documentation are hosted on [Open3D documentation website](http://www.open3d.org/docs/latest/). We want to:
-
+The tasks for this topic include:
 - Add new documentations for undocumented Python/C++ APIs.
 - Update outdated documentations to make them consistent with current functionalities.
 - Ensure consistency between the Python and C++ documentations.
-- Add code snippets in API documentations for clearer illustrations.
 
-#### Topic 2: Update/add examples on "how to do X in Open3D"
+#### Topic 2: Add usage summary code snippets for important data structures
 
-We would like to provide a section in the documentation explaining how to perform basic functionalities using the Open3D library. Most of this information already exists within the current documentation, but it needs to be refactored and adapted to follow a common format. Examples of these functionalities would be:
+Having API documentations on classes and functions are not sufficient. For important data structures, it is much more intuitive to provide code snippets. For example, with these [code snippets for the `Dataset` classes](http://www.open3d.org/docs/latest/tutorial/data/index.html), users can conveniently understand usages and copy-and-paste to their code.
+
+The tasks for this topic include:
+- Update usage summary for `core::Tensor` class
+- Add usage summary for tensor-based geometry classes, e.g. `t::TriangleMesh`, `t::PointCloud`, and `t::RGBDImage`.
+- Add usage summary for tensor-based pipelines, e.g. odometry, registration, SLAC, and SLAM.
+
+#### Topic 3: Add or update high-level examples on "how to do X in Open3D"
+
+We would like to provide a section in the documentation explaining how to perform basic functionalities using the Open3D library. Most of this information already exists within the current documentation, but it needs to be refactored and adapted to follow a common format. Open3D users have submitted various requests for such documentation, they are marked as [`question`](https://github.com/isl-org/Open3D/issues?q=is%3Aopen+is%3Aissue+label%3Aquestion) in our GitHub issues.
+
+Example "how to do X in Open3D" questions include:
 
 - How to load and visualize a point cloud with customized camera pose using Open3D?
 - How to render a triangle mesh to image without a windowing system?
@@ -89,17 +105,16 @@ We would like to provide a section in the documentation explaining how to perfor
 
 ## Additional information
 
-### Open3D has successfully completed Google Season of Docs 2019
+#### Open3D has successfully completed Google Season of Docs 2019
 
 Open3D participated in Google Season of Docs 2019 with a successful completion.
 
 - Project proposal: [Link](https://developers.google.com/season-of-docs/docs/2019/participants/project-open3d-1).
-- Final report: [Link](https://medium.com/@rohanrathi_17702/google-season-of-docs-at-open3d-314a361234f5).
-  - In this report, you will find detailed information on specific components (e.g. color map, camera, bounding box, geometry base, and etc.) the technical writer has contributed to.
+- Final report: [Link](https://medium.com/@rohanrathi_17702/google-season-of-docs-at-open3d-314a361234f5). In this report, you will find detailed information on specific components (e.g. color map, camera, bounding box, geometry base, and etc.) the technical writer has contributed to.
 - Organization & collaboration: The technical writer joined our weekly whole-team meeting, as well as regular documentation meeting with the mentors. We have two mentors from the Open3D organization for this project.
 - Review process: The documentation contribution made by the technical followed our usual code review process, where each pull request must pass all CI unit tests and receive at least one approval from teh admin team.
 
-### Open3D has been selected for Google Summer of Code 2022
+#### Open3D has been selected for Google Summer of Code 2022
 
 We are excited to be selected as a participating organization for the Google Summer of Code 2022. We will be working with participating developers from all over the world to develop various components of Open3D. See the following links for more information.
 
