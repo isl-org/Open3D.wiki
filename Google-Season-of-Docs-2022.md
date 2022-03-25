@@ -1,7 +1,9 @@
 [TEMP]
 - https://developers.google.com/season-of-docs/docs/org-proposal-template
 - http://www.open3d.org/2019/04/11/season-of-docs-for-open3d/
-
+- https://developers.google.com/season-of-docs/docs/2019/participants
+- Videos, Images
+- Add course work requirement
 
 # Update Open3D C++/Python API docs and examples - Open3D
 
@@ -31,13 +33,13 @@ With a total of 2.5M+ Python downloads in 2021, Open3D is vastly popular among e
 
 ### Problem
 
-Open3D's functionalities are growing rapidly, recently we have added the tensor-based geometry classes and algorithms, CUDA acceleration, new visualizer capabilities and more. However, some of the documentations are missing or are not up-to-date. Based on the GitHub issues that we received, users find it confusing to switch between the new and old APIs, and users want more "how to do X" examples to be added to demonstrate the usage of the Open3D library.
+Open3D's functionalities are growing rapidly, recently we have added the tensor-based geometry classes and algorithms, CUDA acceleration, new visualizer capabilities and more. However, some of the documentations are missing (especially C++) or are not up-to-date. Based on the GitHub issues that we received, users find it confusing to switch between the new and old APIs, and users want more "how to do X" examples to be added to demonstrate the usage of the Open3D library.
 
 ### Scope
 
 The Open3D's Google Season of Docs 2022 project has the following scope.
 
-#### Topic 1: Update Python/C++ API documentation.
+#### Topic 1: Update Python/C++ API documentation
 
 Open3D is a multi-language library that has support for both C++ and Python. The documentation are hosted on [Open3D documentation website](http://www.open3d.org/docs/latest/). We want to:
 
@@ -57,9 +59,35 @@ We would like to provide a section in the documentation explaining how to perfor
 
 ### Measuring project's success
 
+- Topic 1:
+  - Coverage of documentation of all tensor-based APIs reaches 100% for both Python and Open3D.
+  - Coverage of high-level usage examples for major data structures (e.g. geometries, visualization, Open3D-ML) reaches 100%.
+- Topic 2:
+  - Reduction of "how to do X" GitHub issues, labeled as `question`.
+
 ### Timeline
 
+5 6 7 8 9 10 11
+
+6 months = 6 * 4 = 24 weeks
+
+3 meetings per week.
+
+- Align with weeks
+- May: Orientation. Knowledge transfer on build system, code organization, contribution process and more.
+- Tensor
+- Geometry
+- Pipelines
+- Visualization
+
+- June-August: Audit existing documentation and create friction log
+- September-October: Create documentation
+- November: Project completion
+
 ## Budget
+
+- Total amounts 12,000 for (2) technical writers
+- 100 thank you gifts for the writers
 
 ## Additional information
 
@@ -68,3 +96,4 @@ We would like to provide a section in the documentation explaining how to perfor
 - Previous experience in Season of Docs, Google Summer of Code
   - Open3D has participated in Google Season of Docs 2019.
   - Open3D was been selected to participate in Google Summer of Code 2022.
+
