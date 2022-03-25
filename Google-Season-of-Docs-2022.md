@@ -22,6 +22,10 @@ Information summary:
 - Youtube: [https://www.youtube.com/channel/UCRJBlASPfPBtPXJSPffJV-w](https://www.youtube.com/channel/UCRJBlASPfPBtPXJSPffJV-w)
 - Check out our recent release videos: [Open3D 0.14](https://www.youtube.com/watch?v=ku43d7VPbR4), [Open3D 0.15](https://www.youtube.com/watch?v=Bs9ry0q3wT0)
 
+Contact us:
+- Email to: `administrator at ivcl.org`
+- Join our Discord server: https://discord.gg/D35BGvn
+
 ## Open3D's Google Season of Docs 2022 project
 
 ### Problem
