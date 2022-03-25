@@ -6,7 +6,7 @@
 - Add course work requirement
 
 
-# GSoD 2022: Update Open3D C++/Python API Docs and Examples
+# Title: Update Open3D C++/Python API Docs and Examples
 
 <!-- <p align="center">
   <img src="https://user-images.githubusercontent.com/1501945/160080342-85ca8b5a-be9e-4287-88cb-9645549efe77.png" width="480" />
@@ -24,10 +24,10 @@ The Open3D frontend exposes a set of carefully selected data structures and algo
 
 With a total of 2.5M+ Python downloads in 2021, Open3D is vastly popular among engineers and researchers worldwide working on 3D computer vision, computer graphics, 3D visualization, and more. We welcome contributions from the open-source community. By contributing to Open3D's Google Season of Docs 2022 projects, you will make an impact on one of the most vibrant 3D computer vision communities.
 
-Open3D.org lives under the non-profit [Embodied AI Foundation](https://www.embodiedaifoundation.org/). The Embodied AI Foundation provides support with the administration and coordination of the resources needed for the development of Open3D. Open3D was originally created within Intel Labs, and the development of Open3D is done in collaboration with Intel Labs.
+[Open3D.org](http://www.open3d.org) lives under the non-profit [Embodied AI Foundation](https://www.embodiedaifoundation.org/). The Embodied AI Foundation provides support with the administration and coordination of the resources needed for the development of Open3D. Open3D was originally created within Intel Labs, and the development of Open3D is done in collaboration with Intel Labs.
 
 Information summary:
-- GSoD 2022 project name: Update Open3D C++/Python API docs and examples
+- GSoD 2022 project name: "Update Open3D C++/Python API Docs and Examples"
 - Organization: Open3D team [http://www.open3d.org](http://www.open3d.org)
 - Source code: [https://github.com/isl-org/Open3D](https://github.com/isl-org/Open3D)
 - Documentation: [http://www.open3d.org/docs/latest](http://www.open3d.org/docs/latest/)
@@ -38,7 +38,7 @@ Information summary:
 
 ### Problem
 
-Open3D's functionalities are growing rapidly, recently we have added the tensor-based geometry classes and algorithms, CUDA acceleration, new visualizer capabilities and more. However, some of the documentations are missing (especially C++) or are not up-to-date. Based on the GitHub issues that we received, users find it confusing to switch between the new and old APIs, and users of asked about "how to do X with Open3D" questions.
+Open3D's functionalities are growing rapidly, recently we have added the tensor-based geometry classes and algorithms, CUDA acceleration, new visualizer capabilities and more. However, some of the documentations are missing or are not up-to-date. Based on the GitHub issues that we received, users find it confusing to switch between the new and old APIs, and users of asked about "how to do X with Open3D" questions.
 
 ### Project scope
 
@@ -51,12 +51,12 @@ The tasks for this topic include:
 - Update outdated documentations to make them consistent with current functionalities.
 - Ensure consistency between the Python and C++ documentations.
 
-#### Topic 2: Add usage summary code snippets for important data structures
+#### Topic 2: Add code snippets for important data structures as usage summary
 
 Having API documentations on classes and functions are not sufficient. For important data structures, it is much more intuitive to provide code snippets. For example, with these [code snippets for the `Dataset` classes](http://www.open3d.org/docs/latest/tutorial/data/index.html), users can conveniently understand usages and copy-and-paste to their code.
 
 The tasks for this topic include:
-- Update usage summary for `core::Tensor` class
+- Update usage summary for the core classes, e.g. `Tensor`, `HashMap`, and `NeighborSearch`.
 - Add usage summary for tensor-based geometry classes, e.g. `t::TriangleMesh`, `t::PointCloud`, and `t::RGBDImage`.
 - Add usage summary for tensor-based pipelines, e.g. odometry, registration, SLAC, and SLAM.
 
@@ -71,34 +71,34 @@ Example "how to do X in Open3D" questions include:
 - How to add a custom ML operation in Open3D-ML?
 - ...
 
-### Measuring project's success
+### Measuring the project's success
 
-- Topic 1:
-  - Coverage of documentation of all tensor-based APIs reaches 100% for both Python and Open3D.
-  - Coverage of high-level usage examples for major data structures (e.g. geometries, visualization, Open3D-ML) reaches 100%.
-- Topic 2:
-  - Reduction of "how to do X" GitHub issues, labeled as `question`.
+We measure the project's success based on whether we have reached our goal for each topic.
+
+- Topic 1: add or update Python/C++ API documentation
+  - 95%+ documentation coverage of all tensor-based APIs in both Python and C++.
+  - 95%+ C++ documentations are consistent with the corresponding Python documentation.
+  - All out-dated documentations are removed or updated.
+- Topic 2: add code snippets for important data structures as usage summary
+  - Usage summary added for the core classes: Tensor, HashMap, and NeighborSearch.
+  - Usage summary added for the tensor-based geometry classes.
+  - Usage summary added for the tensor-based pipelines.
+- Topic 3: add or update high-level examples on "how to do X in Open3D
+  - By by the project completion date, [open issues on "how to do X"](https://github.com/isl-org/Open3D/issues?q=is%3Aopen+is%3Aissue+label%3Aquestion) reduces from 40+ to less than 10.
 
 ### Timeline
 
-5 6 7 8 9 10 11
-
-6 months = 6 * 4 = 24 weeks
-
-3 meetings per week.
-
-- Align with weeks
-- May: Orientation. Knowledge transfer on build system, code organization, contribution process and more.
-- Tensor
-- Geometry
-- Pipelines
-- Visualization
-
-- June-August: Audit existing documentation and create friction log
-- September-October: Create documentation
-- November: Project completion
+|         |                                                                                |
+| ------- | ------------------------------------------------------------------------------ |
+| May     | Orientation. Knowledge transfer on code organization and contribution process. |
+| Jun-Jul | Complete topic 1, 2, and 3 within the `open3d::core` scope.                    |
+| Aug-Sep | Complete topic 1, 2, and 3 within the `open3d::geometry` scope.                |
+| Oct     | Complete topic 1, 2, and 3 within the `open3d::pipelines` scope.               |
+| Nov     | Project completion and final review.                                           |
 
 ## Budget
+
+100% of the budget goes to our technical writers.
 
 - Total amounts 12,000 for (2) technical writers
 - 100 thank you gifts for the writers
