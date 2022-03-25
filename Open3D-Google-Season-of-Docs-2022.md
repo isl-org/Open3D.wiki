@@ -9,10 +9,7 @@
   <img src="https://user-images.githubusercontent.com/1501945/160080342-85ca8b5a-be9e-4287-88cb-9645549efe77.png" width="480" />
 </p>
 
-# Update Open3D C++/Python API docs and examples - Open3D
-
-Proposal for Google Season of Docs 2022.
-
+## Title: Update Open3D C++/Python API docs and examples - Open3D
 
 
 ## About Open3D.org
