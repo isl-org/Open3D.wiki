@@ -14,7 +14,7 @@
 ## About Open3D
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/1501945/160083060-da3e49bd-59eb-4742-a2c1-760fb62bd987.png" width="640" />
+  <img src="https://user-images.githubusercontent.com/1501945/160083060-da3e49bd-59eb-4742-a2c1-760fb62bd987.png" width="480" />
 </p>
 
 Open3D is an open-source library that supports rapid software developments that deal with 3D data. Core features of Open3D include: 3D data structures, 3D data processing algorithms, scene reconstruction, surface alignment, 3D visualization, physically based rendering (PBR), 3D machine learning support with PyTorch and TensorFlow, GPU acceleration for core 3D operations, and more.
@@ -23,29 +23,9 @@ The Open3D frontend exposes a set of carefully selected data structures and algo
 
 With a total of 2.5M+ Python downloads in 2021, Open3D is vastly popular among engineers and researchers worldwide working on 3D computer vision, computer graphics, 3D visualization, and more. We welcome contributions from the open-source community. By contributing to Open3D's Google Season of Docs 2022 projects, you will make an impact on one of the most vibrant 3D computer vision communities.
 
+Open3D.org lives under the non-profit [Embodied AI Foundation](https://www.embodiedaifoundation.org/). The Embodied AI Foundation provides support with the administration and coordination of the resources needed for the development of Open3D. Open3D was originally created within Intel Labs, and the development of Open3D is done in collaboration with Intel Labs.
 
-
-[Open3D.org](http://open3d.org/) lives under the non-profit [Embodied AI Foundation](https://www.embodiedaifoundation.org/). The Embodied AI Foundation provides support with the administration and coordination of the resources needed for the development of Open3D. Open3D was originally created within Intel Labs, and the development of Open3D is done in collaboration with Intel Labs.
-
-Check out our recent release videos:
-
-<p align="center">
-  <a href="https://www.youtube.com/watch?v=ku43d7VPbR4">
-    <img src="https://img.youtube.com/vi/ku43d7VPbR4/0.jpg" alt="Open3D 0.14 release" width="480">
-  </a>
-</p>
-<p align="center">
-  <a href="https://www.youtube.com/watch?v=ku43d7VPbR4">Open3D 0.14 release video</a>
-</p>
-
-<p align="center">
-  <a href="https://www.youtube.com/watch?v=Bs9ry0q3wT0">
-    <img src="https://img.youtube.com/vi/Bs9ry0q3wT0/0.jpg" alt="Open3D 0.15 release" width="480">
-  </a>
-</p>
-<p align="center">
-  <a href="https://www.youtube.com/watch?v=Bs9ry0q3wT0">Open3D 0.15 release video</a>
-</p>
+Check out our recent release videos: [Open3D 0.14 release](https://www.youtube.com/watch?v=ku43d7VPbR4), [Open3D 0.15 release](https://www.youtube.com/watch?v=Bs9ry0q3wT0), 
 
 ## Open3D's Google Season of Docs 2022 project
 
