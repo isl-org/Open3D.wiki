@@ -1,16 +1,4 @@
-[TEMP]
-- https://developers.google.com/season-of-docs/docs/org-proposal-template
-- http://www.open3d.org/2019/04/11/season-of-docs-for-open3d/
-- https://developers.google.com/season-of-docs/docs/2019/participants
-- Videos, Images
-- Add course work requirement
-
-
 # Title: Update Open3D C++/Python API Docs and Examples
-
-<!-- <p align="center">
-  <img src="https://user-images.githubusercontent.com/1501945/160080342-85ca8b5a-be9e-4287-88cb-9645549efe77.png" width="480" />
-</p> -->
 
 ## About Open3D
 
@@ -62,14 +50,13 @@ The tasks for this topic include:
 
 #### Topic 3: Add or update high-level examples on "how to do X in Open3D"
 
-We would like to provide a section in the documentation explaining how to perform basic functionalities using the Open3D library. Most of this information already exists within the current documentation, but it needs to be refactored and adapted to follow a common format. Open3D users have submitted various requests for such documentation, they are marked as [`question`](https://github.com/isl-org/Open3D/issues?q=is%3Aopen+is%3Aissue+label%3Aquestion) in our GitHub issues.
+We would like to provide a section in the documentation explaining how to perform basic functionalities using the Open3D library. Most of this information already exists within the current documentation, but it needs to be refactored and adapted to follow a common format. Open3D users have submitted various requests for such documentation, they are tagged as `question` in the GitHub issues.
 
 Example "how to do X in Open3D" questions include:
 
 - How to load and visualize a point cloud with customized camera pose using Open3D?
 - How to render a triangle mesh to image without a windowing system?
 - How to add a custom ML operation in Open3D-ML?
-- ...
 
 ### Measuring the project's success
 
@@ -78,11 +65,11 @@ We measure the project's success based on whether we have reached our goal for e
 - Topic 1: add or update Python/C++ API documentation
   - 95%+ documentation coverage of all tensor-based APIs in both Python and C++.
   - 95%+ C++ documentations are consistent with the corresponding Python documentation.
-  - All out-dated documentations are removed or updated.
+  - 100% out-dated documentations are removed or updated.
 - Topic 2: add code snippets for important data structures as usage summary
-  - Usage summary added for the core classes: Tensor, HashMap, and NeighborSearch.
-  - Usage summary added for the tensor-based geometry classes.
-  - Usage summary added for the tensor-based pipelines.
+  - Usage summary dos added for the core classes: Tensor, HashMap, and NeighborSearch.
+  - Usage summary dos added for the tensor-based geometry classes.
+  - Usage summary dos added for the tensor-based pipelines.
 - Topic 3: add or update high-level examples on "how to do X in Open3D
   - By by the project completion date, [open issues on "how to do X"](https://github.com/isl-org/Open3D/issues?q=is%3Aopen+is%3Aissue+label%3Aquestion) reduces from 40+ to less than 10.
 
@@ -101,7 +88,7 @@ Documentation topics 1, 2, and 3 will be implemented within each scope.
 
 ## Project budget
 
-All project budgets go to our technical writers.
+All project budget goes to our technical writers.
 
 | Item                                  | Amount     |
 | ------------------------------------- | ---------- |
