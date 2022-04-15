@@ -1,4 +1,4 @@
-# Title: Update Open3D C++/Python API Docs and Examples
+# Update Open3D C++/Python API Docs and Examples
 
 ## About Open3D
 
