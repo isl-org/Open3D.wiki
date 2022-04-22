@@ -1,6 +1,6 @@
 # Update Open3D C++/Python API Docs and Examples
 
-**News**: Open3D was officially selected to participate Google Season of Docs 2022: https://developers.google.com/season-of-docs/docs/participants 
+**News**: Open3D is officially selected to participate Google Season of Docs 2022: https://developers.google.com/season-of-docs/docs/participants 
 
 ## About Open3D
 
