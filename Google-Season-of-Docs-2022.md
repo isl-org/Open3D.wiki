@@ -3,7 +3,8 @@
 **Notes to Open3D GSoD applicants:** 
 - Please fill out the [application form](https://forms.gle/CxR5Kx4gAe2RAJtQ8) by May 06, 2022. 
   - Earlier applicants get a higher chance of admission, as the applications are processed in the order applied.
-  - We'll contact selected candidates via email for interviews.
+  - A successful candidate should be proficient in coding in C++ and Python. We expect the participant to write sample code and tutorials.
+  - We'll contact selected candidates via email for interviews. The interview topics include C++, Python, and technical writing skills.
   - You need a Google account to fill in the form, but you can enter a non-Gmail address in the application form.
 - Check out the [official timeline](https://developers.google.com/season-of-docs/docs/timeline) for your reference.
 
