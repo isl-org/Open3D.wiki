@@ -1,7 +1,7 @@
 # Open3D Google Season of Docs (GSoD) 2022
 
 **Notes to Open3D GSoD applicants:** 
-- Please fill out [this form](https://forms.gle/CxR5Kx4gAe2RAJtQ8) by May 06, 2022. 
+- Please fill out [the application form](https://forms.gle/CxR5Kx4gAe2RAJtQ8) by May 06, 2022. 
 - We'll contact selected candidates via email for interviews.
 - Check out the [official timeline](https://developers.google.com/season-of-docs/docs/timeline) for your reference.
 
