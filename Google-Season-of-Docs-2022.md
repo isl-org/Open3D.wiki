@@ -112,6 +112,8 @@ All project budget goes to our technical writers.
 | Thank-you gifts for technical writers | 100 USD    |
 | Total                                 | 12,100 USD |
 
+Successful technical writers who complete the project and submit their final report will be qualified for the stipend.
+
 ## Additional information
 
 #### Open3D has successfully completed Google Season of Docs 2019
