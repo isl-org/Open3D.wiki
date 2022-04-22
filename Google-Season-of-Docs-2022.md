@@ -2,8 +2,9 @@
 
 **Notes to Open3D GSoD applicants:** 
 - Please fill out [the application form](https://forms.gle/CxR5Kx4gAe2RAJtQ8) by May 06, 2022. 
-  - You need a Google account to fill in the form, but you can enter a non-Gmail address in the form.
-- We'll contact selected candidates via email for interviews.
+  - Earlier applicants get a higher chance of admission, as the applications are processed in the order applied.
+  - We'll contact selected candidates via email for interviews.
+  - You need a Google account to fill in the form, but you can enter a non-Gmail address in the application form.
 - Check out the [official timeline](https://developers.google.com/season-of-docs/docs/timeline) for your reference.
 
 
