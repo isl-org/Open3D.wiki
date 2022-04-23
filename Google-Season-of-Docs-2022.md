@@ -12,7 +12,7 @@
 
 ## About Open3D
 
-**News**: Open3D is [officially selected](https://developers.google.com/season-of-docs/docs/participants) to participate Google Season of Docs 2022.
+**News**: Open3D is [officially selected](https://developers.google.com/season-of-docs/docs/participants) to participate in Google Season of Docs 2022.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/1501945/160083060-da3e49bd-59eb-4742-a2c1-760fb62bd987.png" width="480" />
