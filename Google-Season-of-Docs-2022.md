@@ -6,6 +6,7 @@
   - We'll contact selected candidates via email for a coding challenge and an interview. The interview topics will include C++, Python, and technical writing skills.
   - You need to log in a Google to fill in the form, but you can enter a non-Gmail address in the application form.
   - Earlier applicants get a higher chance of admission, as the applications are processed in the order applied.
+- Upon successful completion, a technical writer will receive a [USD 6,000 stipend](https://github.com/isl-org/Open3D/wiki/Google-Season-of-Docs-2022#project-budget).
 - Check out the [official timeline](https://developers.google.com/season-of-docs/docs/timeline) for your reference.
 
 
