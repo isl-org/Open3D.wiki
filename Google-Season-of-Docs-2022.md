@@ -1,6 +1,12 @@
 # Open3D Google Season of Docs (GSoD) 2022
 
-**Notes to Open3D GSoD applicants:** 
+### Announcement
+
+Two technical writers are joining us for GSoD 2022:
+- [Yueci Deng](https://github.com/yuecideng): Topic 1/2/3 for Open3D.
+- [Asapanna Rakesh](https://github.com/INF800): Topic 1/2/3 for Open3D (ML).
+
+### Notes to Open3D GSoD applicants
 - Please fill out the [application form](https://forms.gle/CxR5Kx4gAe2RAJtQ8) by May 06, 2022. 
   - A successful candidate should be proficient in coding in C++ and Python. We expect the participant to write sample code and tutorials.
   - We'll contact selected candidates via email for a coding challenge and an interview. The interview topics will include C++, Python, and technical writing skills.
