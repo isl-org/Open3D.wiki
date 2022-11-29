@@ -49,13 +49,13 @@ All our budgets go to the technical writers. We estimate our budgets based on th
 - May 2022: Project started.
 - June 2022: Familiarize with the project and start by fixing bugs.
 - July-October 2022: Main GSoD contribution period. 
-  - Various documentation has been added.
-  - Some new features and bug fixes were also added by the technical writer.
 - November 2022: Finalize the project and submit the evaluation.
 
 ## Results
 
 In summary, Yueci has did an excellent job, submitted multiple pull requests, and made significant contributions to the Open3D project's documentation. Most of Yueci's work have already been merged into the `master` branch.
+
+In addition to various documentation items, some new features and bug fixes were also added by the technical writer. All of these changes have been properly documented within the code.
 
 Here is a list of contributions by Yueci:
 
