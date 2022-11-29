@@ -32,15 +32,12 @@ All our budgets go to the technical writers. We estimate our budgets based on th
 
 ### Participants
 
-**Technical writers:** We are glad to have [Yueci Deng](https://github.com/yuecideng) and [Asapanna Rakesh](https://github.com/INF800) joining us as technical writers. 
-
-**Mentors:** On the Open3D team side, [Yixing Lao](https://github.com/yxlao) and [Sameer Sheorey](https://github.com/ssheorey) serve as the mentors for the project. 
-
-**Communication:** The technical writers and the mentors communicated closely via weekly meetings, Discord, and GitHub comments/reviews. In particular, we integrated the technical writers in the full Open3D team meetings to give everyone more context about the future directions of the project. 
-
-**Contributions:**
-- Yueci did an excellent job, submitted multiple pull requests, and made significant contributions to the Open3D project. 
-- Unfortunately, Asapanna was not able to continue and dropped out of the project due to personal reasons.
+- **Technical writers:** We are glad to have [Yueci Deng](https://github.com/yuecideng) and [Asapanna Rakesh](https://github.com/INF800) joining us as technical writers. 
+- **Mentors:** On the Open3D team side, [Yixing Lao](https://github.com/yxlao) and [Sameer Sheorey](https://github.com/ssheorey) serve as the mentors for the project. 
+- **Communication:** The technical writers and the mentors communicated closely via weekly meetings, Discord, and GitHub comments/reviews. In particular, we integrated the technical writers in the full Open3D team meetings to give everyone more context about the future directions of the project. 
+- **Contributions:**
+  - Yueci did an excellent job, submitted multiple pull requests, and made significant contributions to the Open3D project. 
+  - Unfortunately, Asapanna was not able to continue and dropped out of the project due to personal reasons.
 
 
 ## Timeline
