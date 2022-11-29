@@ -53,7 +53,7 @@ All our budgets go to the technical writers. We estimate our budgets based on th
 
 ## Results
 
-In summary, Yueci has did an excellent job, submitted multiple pull requests, and made significant contributions to the Open3D project's documentation. Most of Yueci's work have already been merged into the `master` branch.
+In summary, Yueci has done an excellent job, submitted multiple pull requests, and made significant contributions to the Open3D project's documentation. Most of Yueci's work has already been merged into the `master` branch.
 
 In addition to various documentation items, some new features and bug fixes were also added by the technical writer. All of these changes have been properly documented within the code.
 
@@ -87,24 +87,20 @@ Here is a list of contributions by our GSoD contributor, Yueci:
 - [#5137: Fix Windows build error](https://github.com/isl-org/Open3D/pull/5137)
 
 
-### Metrics
+**Metrics and Analysis** 
 
-What metrics did you choose to measure the success of the project? Were you able to collect those metrics? Did the metrics correlate well or poorly with the outcomes you wanted for the project? Did your metrics change since your proposal?
+We consider our GSoD project a success. Although we have only one contributor who completes the project, this contributor has made significant and valuable contributions to Open3D.
 
+In terms of documentation, Yueci has contributed multiple pull requests, such as "fix doc error for tensor functions", "Fix doc typo", "Add doc for tensor with pickle support", and "Tensor PointCloud tutorial". In particular, the last one "Tensor PointCloud tutorial" addresses our main issue of adding documentation for the Open3D 1.0 tensor API and tensor-based geometries.
 
-### Analysis
-
-What went well? What was unexpected? What hurdles or setbacks did you face? Do you consider your project successful? Why or why not? (If it's too early to tell, explain when you expect to be able to judge the success of your project.)
-
+In addition, Yueci has also made various contributions in adding new features and bug fixes.
 
 ## Summary
 
-In 2-4 paragraphs, summarize your project experience. Highlight what you learned, and what you would choose to do differently in the future. What advice would you give to other projects trying to solve a similar problem with the documentation?
 
+## Acknowledgments
 
-## Appendix
-
-If you have other materials you'd like to link to (for example, if you created a contract for working with your technical writer that you'd like to share, templates for your documentation project, or other open documentation resources, you can list and link them here). The Appendix is also a good place to list links to any documentation tools or resources you used or a place to add thanks or acknowledgments that might not fit into the sections above.
-
-Acknowledgments
+- We'd like to thank all our technical writers for their participation and contributions.
+- We'd like to thank Google for organizing this event. 
+- We'd also like to thank other Open3D team members for their help in this project: @errissa, @benjaminum, @reyanshsolis, @germanros1987. 
 
