@@ -1,4 +1,4 @@
-# Open3D Google Season of Docs (GSoD) 2022 Case Study (Final Reports)
+# Open3D Google Season of Docs (GSoD) 2022 Case Study (Final Report)
 
 (We have submitted this page's URL to Google. **Do not change the tile of this page.** Otherwise, the URL will be changed.)
 
