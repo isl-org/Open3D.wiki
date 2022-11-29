@@ -55,7 +55,7 @@ All our budgets go to the technical writers. We estimate our budgets based on th
 
 ## Results
 
-In summary, Yueci has did an excellent job, submitted multiple pull requests, and made significant contributions to the Open3D project's documentation.
+In summary, Yueci has did an excellent job, submitted multiple pull requests, and made significant contributions to the Open3D project's documentation. Most of Yueci's work have already been merged into the `master` branch.
 
 Here is a list of contributions by Yueci:
 
