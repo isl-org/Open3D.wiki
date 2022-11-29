@@ -57,7 +57,7 @@ In summary, Yueci has did an excellent job, submitted multiple pull requests, an
 
 In addition to various documentation items, some new features and bug fixes were also added by the technical writer. All of these changes have been properly documented within the code.
 
-Here is a list of contributions by Yueci:
+Here is a list of contributions by our GSoD contributor, Yueci:
 
 - [#5709: Enable python copy and deepcopy for tensor geometry](https://github.com/isl-org/Open3D/pull/5709)
 - [#5708: Fix bug for open3d cuda call](https://github.com/isl-org/Open3D/pull/5708)
