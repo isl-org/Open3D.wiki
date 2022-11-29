@@ -59,8 +59,33 @@ In summary, Yueci has did an excellent job, submitted multiple pull requests, an
 
 Here is a list of contributions by Yueci:
 
-- Fix Windows build error: https://github.com/isl-org/Open3D/pull/5137
-- #5709
+- [#5709: Enable python copy and deepcopy for tensor geometry](https://github.com/isl-org/Open3D/pull/5709)
+- [#5708: Fix bug for open3d cuda call](https://github.com/isl-org/Open3D/pull/5708)
+- [#5687: Tensor PointCloud tutorial](https://github.com/isl-org/Open3D/pull/5687)
+- [#5572: Add RemoveStatisticalOutliers to tensor PointCloud](https://github.com/isl-org/Open3D/pull/5572)
+- [#5566: Make PaintUniformColor return by reference](https://github.com/isl-org/Open3D/pull/5566)
+- [#5565: Add doc for tensor with pickle support](https://github.com/isl-org/Open3D/pull/5565)
+- [#5509: Enable pickling for tensor and tensor based geometry](https://github.com/isl-org/Open3D/pull/5509)
+- [#5490: Fix when using Dispatch in external project](https://github.com/isl-org/Open3D/pull/5490)
+- [#5457: Add PointCloud Boundary Detection](https://github.com/isl-org/Open3D/pull/5457)
+- [#5429: Add Tensor FPFH](https://github.com/isl-org/Open3D/pull/5429)
+- [#5424: Enable radius search for Tensor Pointcloud](https://github.com/isl-org/Open3D/pull/5424)
+- [#5389: Add Tensor OBB](https://github.com/isl-org/Open3D/pull/5389)
+- [#5330: Add some legacy warppers for Tensor PointCloud](https://github.com/isl-org/Open3D/pull/5330)
+- [#5326: Fix error in python t_reconstruction example](https://github.com/isl-org/Open3D/pull/5326)
+- [#5323: Fix doc typo](https://github.com/isl-org/Open3D/pull/5323)
+- [#5299: Add normal related functions to PointCloud and TriangleMesh](https://github.com/isl-org/Open3D/pull/5299)
+- [#5267: Add Tensor AxisAlignedBoundingBox](https://github.com/isl-org/Open3D/pull/5267)
+- [#5261: Add tensor minimum/maximum ops](https://github.com/isl-org/Open3D/pull/5261)
+- [#5252: fix doc error for tensor functions](https://github.com/isl-org/Open3D/pull/5252)
+- [#5202: Add uniform and random down sample methods in Tensor PointCloud](https://github.com/isl-org/Open3D/pull/5202)
+- [#5186: Legacy offline reconstruction C++ Runner](https://github.com/isl-org/Open3D/pull/5186)
+- [#5171: Add interface for get cropped geometry from VisualizerWithEditing class](https://github.com/isl-org/Open3D/pull/5171)
+- [#5167: Offline SLAM Small Bug Fix](https://github.com/isl-org/Open3D/pull/5167)
+- [#5150: Add SelectByIndex and improve minor of SelectByMask](https://github.com/isl-org/Open3D/pull/5150)
+- [#5139: Fix SYCLDemo build error when SYCL is not enabled](https://github.com/isl-org/Open3D/pull/5139)
+- [#5137: Fix Windows build error](https://github.com/isl-org/Open3D/pull/5137)
+
 
 ### Metrics
 
