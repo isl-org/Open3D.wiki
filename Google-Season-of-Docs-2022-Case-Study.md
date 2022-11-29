@@ -86,21 +86,14 @@ Here is a list of contributions by our GSoD contributor, Yueci:
 - [#5139: Fix SYCLDemo build error when SYCL is not enabled](https://github.com/isl-org/Open3D/pull/5139)
 - [#5137: Fix Windows build error](https://github.com/isl-org/Open3D/pull/5137)
 
-
-**Metrics and Analysis** 
-
-We consider our GSoD project a success. Although we have only one contributor who completes the project, this contributor has made significant and valuable contributions to Open3D.
-
-In terms of documentation, Yueci has contributed multiple pull requests, such as "fix doc error for tensor functions", "Fix doc typo", "Add doc for tensor with pickle support", and "Tensor PointCloud tutorial". In particular, the last one "Tensor PointCloud tutorial" addresses our main issue of adding documentation for the Open3D 1.0 tensor API and tensor-based geometries.
-
-In addition, Yueci has also made various contributions in adding new features and bug fixes.
-
 ## Summary
 
+We consider our GSoD project a success. Although we have only one contributor (Yueci) who completes the project, Yueci has made significant and valuable contributions to Open3D.
+
+In terms of documentation, Yueci has contributed multiple pull requests, such as "fix doc error for tensor functions", "Fix doc typo", "Add doc for tensor with pickle support", and "Tensor PointCloud tutorial". In particular, the last one "Tensor PointCloud tutorial" addresses our main issue of adding documentation for the Open3D 1.0 tensor API and tensor-based geometries. In addition, Yueci has also made various contributions in adding new features and bug fixes.
 
 ## Acknowledgments
 
 - We'd like to thank all our technical writers for their participation and contributions.
 - We'd like to thank Google for organizing this event. 
-- We'd also like to thank other Open3D team members for their help in this project: @errissa, @benjaminum, @reyanshsolis, @germanros1987. 
-
+- We'd like to thank other Open3D team members for their help in this project: @errissa, @benjaminum, @reyanshsolis, and @germanros1987. 
