@@ -1,12 +1,16 @@
 # Open3D Google Season of Docs (GSoD) 2022 Case Study (Final Reports)
 
-Note: We have submitted this page's URL to Google for final evaluation. Do not change the tile of this page. Otherwise, the URL will be changed. 
+Note: We have submitted this page's URL to Google for final evaluation. **Do not change the tile of this page.** Otherwise, the URL will be changed. 
 
 ## Organization or Project
 
 Update Open3D API Docs and Examples - Open3D
 
 ## Organization Description
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/1501945/160083060-da3e49bd-59eb-4742-a2c1-760fb62bd987.png" width="480" />
+</p>
 
 Open3D is an open-source library that supports rapid software developments with 3D data. Core features of Open3D include 3D data structures, 3D data processing algorithms, scene reconstruction, surface alignment, 3D visualization, physically based rendering (PBR), 3D machine learning support with PyTorch and TensorFlow, GPU acceleration for core 3D operations, and more.
 
