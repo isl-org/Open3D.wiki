@@ -40,17 +40,30 @@ All our budgets go to the technical writers. We estimate our budgets based on th
 
 **Contributions:**
 - Yueci did an excellent job, submitted multiple pull requests, and made significant contributions to the Open3D project. 
-- Unofortunately, Asapanna was not able to continue and dropped out of the project due to personal reasons.
+- Unfortunately, Asapanna was not able to continue and dropped out of the project due to personal reasons.
 
 
 ## Timeline
-Give a short overview of the timeline of your project (indicate estimated end date or intermediate milestones if project is ongoing).
+
+- May 2022: Technical writer hiring.
+- May 2022: Project started.
+- June 2022: Familiarize with the project and start by fixing bugs.
+- July-October 2022: Main GSoD contribution period. 
+  - Various documentation has been added.
+  - Some new features and bug fixes were also added by the technical writer.
+- November 2022: Finalize the project and submit the evaluation.
 
 ## Results
 
-What was created, updated, or otherwise changed? Include links to published documentation if available. Were there any deliverables in the proposal that did not get created? List those as well.
+In summary, Yueci has did an excellent job, submitted multiple pull requests, and made significant contributions to the Open3D project's documentation.
+
+Here is a list of contributions by Yueci:
+
+- Fix Windows build error: https://github.com/isl-org/Open3D/pull/5137
+- #5709
 
 ### Metrics
+
 What metrics did you choose to measure the success of the project? Were you able to collect those metrics? Did the metrics correlate well or poorly with the outcomes you wanted for the project? Did your metrics change since your proposal?
 
 
