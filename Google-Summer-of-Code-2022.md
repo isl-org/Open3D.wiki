@@ -1,3 +1,13 @@
+**News** (Sep 19, 2022): All Open3D GSoC projects have been succesfully completed! Congratulations to the GSoC contributors!
+
+**News** (May 20, 2022): Here are the selected GSoC 2022 projects: 
+
+Contributor | Project | Assigned Mentors
+--- | --- | ---
+fanxiaolin | Open3D visualization on cloud notebooks | Rene
+Narayanan E.R. | Open3D-ML 3D Object detection model (PV-RCNN++) | Sanskar Agrawal
+Zhengyu | Geometry processing algorithms for tensor-based geometry | Yixing
+
 **News**: The application period has ended for GSoC 2022. Successful candidates will be notified by Google. You may apply for our [Google Season of Docs 2022](https://github.com/isl-org/Open3D/wiki/Google-Season-of-Docs-2022) project by May 06, 2022.
 
 # Introduction
