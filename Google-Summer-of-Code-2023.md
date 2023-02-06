@@ -79,5 +79,26 @@ C++ and Python wrappers for:
 **Difficulty Level:** Medium
 
 **References:**
+* https://graphics.pixar.com/usd/release/index.html
 
-https://graphics.pixar.com/usd/release/index.html
+
+## Contact
+
+### Open3D GSoC Admins
+
+- Sameer Sheorey (sameer DOT sheorey AT ivcl DOT org)
+- Yixing Lao (administrator AT ivcl DOT org)
+
+### Open3D GSoC Mentors
+
+- Sameer Sheorey (@ssheorey)
+- Rene Sepulveda (@errissa)
+- Benjamin Ummenhofer (@benjaminum)
+- Yixing Lao (@yxlao)
+
+### Forum
+<!-- - [Join Our Discord server](https://discord.gg/D35BGvn). Post your question in the `gsoc-gsod-2022` channel. -->
+- [Open3D GSoC Discussions](https://github.com/isl-org/Open3D/discussions/categories/gsoc)
+
+***
+Adapted from [FFMPEG GSoC ideas page](https://trac.ffmpeg.org/wiki/SponsoringPrograms/GSoC/2022)
