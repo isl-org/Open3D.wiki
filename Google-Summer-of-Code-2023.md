@@ -66,20 +66,14 @@ C++ and Python wrappers for:
  src="https://user-images.githubusercontent.com/41028320/217089055-981c5751-25c1-4124-bd3f-ea951246acf4.jpg">
 </p>
 
-**Description:** The goal of this project is to bring support for the Universal Scene Description (USD) file format to Open3D. Although originally developed by Pixar, USD is now widely supported by many 3D software packages and is used in many domains including visual effects, architecture, simulation, and robotics. The USD format is as much a framework as it is a file format and will require considerably more effort to bring to Open3D than just writing I/O plugins for the format. The contributor will be expected to identify and address the technical gaps in Open3D necessary to support USD including but not limited to new data structures to represent USD data in Open3D.
-
-**Expected Outcome:** The Pixar USD demo assets can be loaded and visualized in Open3D and a scene created in Open3D can be saved as USD and correctly loaded and visualized in a 3rd party 3D software package such as Blender.
-
-**Possible Mentors:** René Sepúlveda, Benjamin Ummenhofer
-
-**Skills Required:** C++, Python, 3D graphics (helpful)
-
-**Expected Size:** 350hr
-
-**Difficulty Level:** Medium
-
-**References:**
-* https://graphics.pixar.com/usd/release/index.html
+* **Description:** The goal of this project is to bring support for the Universal Scene Description (USD) file format to Open3D. Although originally developed by Pixar, USD is now widely supported by many 3D software packages and is used in many domains including visual effects, architecture, simulation, and robotics. The USD format is as much a framework as it is a file format and will require considerably more effort to bring to Open3D than just writing I/O plugins for the format. The contributor will be expected to identify and address the technical gaps in Open3D necessary to support USD including but not limited to new data structures to represent USD data in Open3D.
+* **Expected Outcome:** The Pixar USD demo assets can be loaded and visualized in Open3D and a scene created in Open3D can be saved as USD and correctly loaded and visualized in a 3rd party 3D software package such as Blender.
+* **Possible Mentors:** René Sepúlveda, Benjamin Ummenhofer
+* **Skills Required:** C++, Python, 3D graphics (helpful)
+* **Expected Size:** 350hr
+* **Difficulty Level:** Medium
+* **References:**
+  * https://graphics.pixar.com/usd/release/index.html
 
 
 ## Contact
